@@ -23,6 +23,7 @@
   <project path="external/gptfdisk" name="PixelOS-AOSP/android_external_gptfdisk" groups="pdk" remote="github" />
   <project path="external/libjxl" name="PixelOS-AOSP/android_external_libjxl" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-AOSP/android_external_mksh" groups="pdk" remote="github" />
+  <project path="external/openssh" name="PixelOS-AOSP/android_external_openssh" groups="pdk" remote="github" />
   <project path="external/skia" name="PixelOS-AOSP/android_external_skia" groups="pdk,qcom_msm8x26" remote="github" />
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
   <project path="external/XMP-Toolkit-SDK" name="PixelOS-AOSP/android_external_XMP-Toolkit-SDK" groups="pdk" remote="github" />

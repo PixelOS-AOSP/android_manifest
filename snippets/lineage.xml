@@ -8,7 +8,6 @@
   <project path="external/libncurses" name="PixelOS-External/android_external_libncurses" remote="github" />
   <project path="external/nano" name="PixelOS-External/android_external_nano" remote="github" />
   <project path="external/ntfs-3g" name="PixelOS-External/android_external_ntfs-3g" remote="github" />
-  <project path="external/openssh" name="PixelOS-External/android_external_openssh" groups="pdk" remote="github" />
   <project path="external/rsync" name="PixelOS-External/android_external_rsync" remote="github" />
   <project path="external/unrar" name="PixelOS-External/android_external_unrar" remote="github" />
   <project path="external/vim" name="PixelOS-External/android_external_vim" remote="github" />
