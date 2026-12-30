@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <remove-project name="device/google/sdv" />
+  <remove-project name="device/google/sdv_display_safety" />
   <remove-project name="kernel/configs" />
   <remove-project name="platform/bionic" />
   <remove-project name="platform/build" />
@@ -15,6 +17,7 @@
   <remove-project name="platform/external/e2fsprogs" />
   <remove-project name="platform/external/google-highway" />
   <remove-project name="platform/external/gptfdisk" />
+  <remove-project name="platform/external/impress-prebuilts" />
   <remove-project name="platform/external/libjxl" />
   <remove-project name="platform/external/mksh" />
   <remove-project name="platform/external/skia" />
@@ -29,6 +32,7 @@
   <remove-project name="platform/hardware/libhardware" />
   <remove-project name="platform/hardware/nxp/nfc" />
   <remove-project name="platform/hardware/qcom/wlan" />
+  <remove-project name="platform/hardware/sdv/interfaces" />
   <remove-project name="platform/packages/apps/Settings" />
   <remove-project name="platform/packages/modules/adb" />
   <remove-project name="platform/packages/modules/Bluetooth" />
@@ -37,6 +41,7 @@
   <remove-project name="platform/packages/modules/Wifi" />
   <remove-project name="platform/packages/providers/MediaProvider" />
   <remove-project name="platform/packages/services/DeviceAsWebcam" />
+  <remove-project name="platform/packages/services/display_safety" />
   <remove-project name="platform/packages/services/Telecomm" />
   <remove-project name="platform/packages/services/Telephony" />
   <remove-project name="platform/system/bpf" />
@@ -53,6 +58,22 @@
   <remove-project name="platform/system/memory/libmeminfo" />
   <remove-project name="platform/system/security" />
   <remove-project name="platform/system/sepolicy" />
+  <remove-project name="platform/system/software_defined_vehicle/automotive_services" />
+  <remove-project name="platform/system/software_defined_vehicle/common" />
+  <remove-project name="platform/system/software_defined_vehicle/health_monitor" />
+  <remove-project name="platform/system/software_defined_vehicle/lifecycle_management" />
+  <remove-project name="platform/system/software_defined_vehicle/middleware" />
+  <remove-project name="platform/system/software_defined_vehicle/orchestration" />
+  <remove-project name="platform/system/software_defined_vehicle/platform" />
+  <remove-project name="platform/system/software_defined_vehicle/samples" />
+  <remove-project name="platform/system/software_defined_vehicle/sdv_gateway" />
+  <remove-project name="platform/system/software_defined_vehicle/service_bundles_registry" />
+  <remove-project name="platform/system/software_defined_vehicle/some_ip" />
+  <remove-project name="platform/system/software_defined_vehicle/telemetry" />
+  <remove-project name="platform/system/software_defined_vehicle/tools" />
+  <remove-project name="platform/system/software_defined_vehicle/update_manager" />
+  <remove-project name="platform/system/software_defined_vehicle/vpm" />
+  <remove-project name="platform/system/software_defined_vehicle/vsidl" />
   <remove-project name="platform/system/update_engine" />
   <remove-project name="platform/system/vold" />
   <remove-project name="platform/system/zygote" />
