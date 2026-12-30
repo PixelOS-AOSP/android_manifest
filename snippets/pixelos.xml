@@ -23,6 +23,7 @@
   <project path="external/gptfdisk" name="PixelOS-AOSP/android_external_gptfdisk" groups="pdk" remote="github" />
   <project path="external/libjxl" name="PixelOS-AOSP/android_external_libjxl" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-AOSP/android_external_mksh" groups="pdk" remote="github" />
+  <project path="external/pdfium" name="PixelOS-AOSP/android_external_pdfium" groups="pdk" remote="github" />
   <project path="external/skia" name="PixelOS-AOSP/android_external_skia" groups="pdk,qcom_msm8x26" remote="github" />
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
   <project path="external/XMP-Toolkit-SDK" name="PixelOS-AOSP/android_external_XMP-Toolkit-SDK" groups="pdk" remote="github" />
@@ -46,8 +47,10 @@
   <project path="packages/modules/adb" name="PixelOS-AOSP/android_packages_modules_adb" groups="pdk" remote="github" />
   <project path="packages/modules/Bluetooth" name="PixelOS-AOSP/android_packages_modules_Bluetooth" groups="pdk" remote="github" />
   <project path="packages/modules/Connectivity" name="PixelOS-AOSP/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="github" />
+  <project path="packages/modules/IntentResolver" name="PixelOS-AOSP/android_packages_modules_IntentResolver" groups="pdk,sysui-studio" remote="github" />
   <project path="packages/modules/Permission" name="PixelOS-AOSP/android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/modules/Wifi" name="PixelOS-AOSP/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="packages/providers/DownloadProvider" name="PixelOS-AOSP/android_packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/providers/MediaProvider" name="PixelOS-AOSP/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
   <project path="packages/services/DeviceAsWebcam" name="PixelOS-AOSP/android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/services/Telecomm" name="PixelOS-AOSP/android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="github" />
@@ -63,6 +66,7 @@
   <project path="system/memory/libion" name="PixelOS-AOSP/android_system_memory_libion" groups="pdk" remote="github" />
   <project path="system/memory/libdmabufheap" name="PixelOS-AOSP/android_system_memory_libdmabufheap" groups="pdk" remote="github" />
   <project path="system/memory/libmeminfo" name="PixelOS-AOSP/android_system_memory_libmeminfo" groups="pdk" remote="github" />
+  <project path="system/netd" name="PixelOS-AOSP/android_system_netd" groups="pdk" remote="github" />
   <project path="system/sepolicy" name="PixelOS-AOSP/android_system_sepolicy" groups="pdk" remote="github" />
   <project path="system/security" name="PixelOS-AOSP/android_system_security" groups="pdk" remote="github" />
   <project path="system/update_engine" name="PixelOS-AOSP/android_system_update_engine" groups="pdk" remote="github" />
